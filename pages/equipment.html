@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR Nexus — 3D Equipment</title>
+  <link rel="stylesheet" href="../style.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="home.html" class="logo">
+        <img src="../Images/vr-logo.png" alt="VR Nexus Logo" class="logo-img" />
+        VR <span>NEXUS</span>
+      </a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="equipment.html" class="active">3D Equipment</a>
+        <a href="tutorial.html">VR Tutorial</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-section">
+      <div class="section-head">
+        <span class="badge">MODUL 02</span>
+        <h2>Get to Know VR (3D) Hardware</h2>
+        <p>Rotate the 3D model and click on the numbered points to view the function of each component.</p>
+      </div>
+
+      <div class="equipment-layout">
+        <div class="hotspot-stage model-stage">
+          <model-viewer
+            id="vrModel"
+            src="../Images/vrheadset.glb"
+            alt="Model 3D VR Headset dan Controllers"
+            camera-controls
+            auto-rotate
+            shadow-intensity="1"
+            interaction-prompt="auto"
+            class="vr-model-viewer">
+
+            <button type="button" class="hotspot-3d active" slot="hotspot-strap"
+              data-position="0.0048 0.1481 -0.0051" data-normal="0 1 0" data-hs="strap" title="Head Strap">
+              1
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-camera"
+              data-position="0.0046 0.0663 0.1305" data-normal="0 0 1" data-hs="camera" title="Tracking Cameras">
+              2
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-visor"
+              data-position="-0.0336 0.0551 0.0722" data-normal="0 0 1" data-hs="visor" title="Display / Visor">
+              3
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-controller"
+              data-position="0.1732 0.0516 0.0643" data-normal="0 1 0" data-hs="controller" title="VR Controller">
+              4
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-charger"
+              data-position="0.1012 0.0775 0.0754" data-normal="0 1 0" data-hs="charger" title="Charger">
+              5
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-power"
+              data-position="0.0957 0.0532 0.0929" data-normal="0 1 0" data-hs="power" title="Power Button">
+              6
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-distance"
+              data-position="0.0448 0.0172 0.1194" data-normal="0 1 0" data-hs="distance" title="Lens Distance">
+              7
+            </button>
+
+            <button type="button" class="hotspot-3d" slot="hotspot-volume"
+              data-position="-0.0486 0.0181 0.1150" data-normal="0 0 1" data-hs="volume" title="Volume Button">
+              8
+            </button>
+          </model-viewer>
+        </div>
+
+        <div class="glass-card" id="hotspotInfo">
+          <span class="badge">SELECTED COMPONENTS</span>
+          <div class="hotspot-picker">
+            <label for="hsSelect">Pilih komponen secara pantas (Mobile):</label>
+            <select id="hsSelect">
+              <option value="strap">1. Head Strap</option>
+              <option value="camera">2. Tracking Cameras</option>
+              <option value="visor">3. Display / Visor</option>
+              <option value="controller">4. VR Controller</option>
+              <option value="charger">5. Charger / USB-C Port</option>
+              <option value="power">6. Power Button</option>
+              <option value="distance">7. Lens Distance / IPD Wheel</option>
+              <option value="volume">8. Volume Button</option>
+            </select>
+          </div>
+          <h3 id="hsTitle">Head Strap</h3>
+          <p id="hsDesc" class="muted">
+            Balances the weight of the headset on the head, ensuring it is comfortable to wear and does not easily fall off during movement.
+          </p>
+          <p class="muted model-hint">
+            Tip: Drag to rotate 360° and pinch/scroll to zoom.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Logo (Kiri Bawah) -->
+  <a href="home.html" class="floating-logo" aria-label="VR Nexus Home" title="VR Nexus">
+    <img src="../Images/vr-logo.png" alt="VR Nexus Floating Logo" />
+  </a>
+
+  <footer>
+    <p>&copy; 2026 VR Nexus — Interactive Learning Platform.</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

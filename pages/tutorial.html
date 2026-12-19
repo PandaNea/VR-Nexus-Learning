@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR Nexus — VR Tutorial</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="home.html" class="logo">
+        <img src="../Images/vr-logo.png" alt="VR Nexus Logo" class="logo-img" />
+        VR <span>NEXUS</span>
+      </a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="equipment.html">3D Equipment</a>
+        <a href="tutorial.html" class="active">VR Tutorial</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-section">
+    <div class="section-head">
+      <span class="badge">MODULE 03</span>
+      <h2>Getting Started with VR Guide</h2>
+      <p>Follow this step-by-step guide before starting your first VR session.</p>
+    </div>
+
+    <div class="tutorial-box">
+      <div class="progress-meta">
+        <span id="step-label">Step 1 of 5</span>
+        <span id="step-percent">20%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="tutorial-progress"></div>
+      </div>
+
+      <div class="step-dots" id="step-dots"></div>
+
+      <div class="step-content">
+        <h3 id="step-title"></h3>
+        <p id="step-desc"></p>
+      </div>
+
+      <div class="tutorial-actions">
+        <button class="btn-secondary" id="prev-step" onclick="changeStep(-1)">← Previous</button>
+        <button class="btn-primary" id="next-step" onclick="changeStep(1)">Next Step →</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Logo (Kiri Bawah) -->
+  <a href="home.html" class="floating-logo" aria-label="VR Nexus Home" title="VR Nexus">
+    <img src="../Images/vr-logo.png" alt="VR Nexus Floating Logo" />
+  </a>
+
+  <footer>
+    <p>&copy; 2026 VR Nexus — Interactive Learning Platform.</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

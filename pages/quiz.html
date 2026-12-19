@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR Nexus — VR Quiz Challenge</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="home.html" class="logo">
+        <img src="../Images/vr-logo.png" alt="VR Nexus Logo" class="logo-img" />
+        VR <span>NEXUS</span>
+      </a>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="intro.html">Introduction</a>
+        <a href="equipment.html">3D Equipment</a>
+        <a href="tutorial.html">VR Tutorial</a>
+        <a href="quiz.html" class="active">Quiz</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-section">
+    <div class="section-head">
+      <span class="badge">MIND CHECK</span>
+      <h2>VR Quiz Challenge</h2>
+      <p>Answer these 10 short questions to test your understanding.</p>
+    </div>
+
+    <div class="quiz-box" id="quiz-container">
+      <div class="quiz-meta">
+        <span id="quiz-progress-text">QUESTION 1 OF 10</span>
+        <span id="quiz-score-text">Score: 0</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="quiz-progress-bar" style="width: 10%;"></div>
+      </div>
+
+      <div class="quiz-question" id="quiz-question"></div>
+      <div class="options-list" id="quiz-options"></div>
+      <div class="quiz-feedback" id="quiz-feedback"></div>
+
+      <div style="display: flex; justify-content: flex-end;">
+        <button class="btn-primary" id="next-question-btn" onclick="nextQuestion()" style="display: none;">
+          Next Question →
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Floating Logo (Kiri Bawah) -->
+  <a href="home.html" class="floating-logo" aria-label="VR Nexus Home" title="VR Nexus">
+    <img src="../Images/vr-logo.png" alt="VR Nexus Floating Logo" />
+  </a>
+
+  <footer>
+    <p>&copy; 2026 VR Nexus — Interactive Learning Platform.</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
